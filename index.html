@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sagor Das - Biomedical Engineering Student & Researcher</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+            background-color: #eef2f5;
+            color: #1a2a3a;
+            line-height: 1.5;
+            padding: 40px 20px;
+        }
+
+        .resume {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #0b3b4f 0%, #1a5a6e 100%);
+            color: white;
+            padding: 30px 35px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .header .subtitle {
+            font-size: 18px;
+            opacity: 0.9;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .contact-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            font-size: 14px;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            padding-top: 18px;
+            margin-top: 5px;
+        }
+
+        .contact-bar a, .contact-bar span {
+            color: white;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: opacity 0.2s;
+        }
+
+        .contact-bar a:hover {
+            opacity: 0.8;
+            text-decoration: underline;
+        }
+
+        /* Content */
+        .content {
+            padding: 30px 35px;
+        }
+
+        /* Section styling */
+        .section {
+            margin-bottom: 28px;
+            break-inside: avoid;
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #0b3b4f;
+            border-bottom: 3px solid #0b3b4f;
+            padding-bottom: 6px;
+            margin-bottom: 16px;
+            letter-spacing: -0.2px;
+        }
+
+        /* Entry styling */
+        .entry {
+            margin-bottom: 18px;
+        }
+
+        .entry-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 6px;
+        }
+
+        .entry-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: #1a4c5e;
+        }
+
+        .entry-date {
+            font-size: 14px;
+            color: #5f7f8c;
+            font-weight: 400;
+        }
+
+        .entry-subtitle {
+            font-weight: 600;
+            font-size: 15px;
+            color: #2c5a6e;
+            margin-bottom: 6px;
+        }
+
+        .entry-location {
+            font-size: 13px;
+            color: #6f8f9c;
+            margin-bottom: 8px;
+            font-style: italic;
+        }
+
+        .entry-list {
+            padding-left: 20px;
+            margin-top: 6px;
+        }
+
+        .entry-list li {
+            margin-bottom: 6px;
+            font-size: 14px;
+            line-height: 1.45;
+        }
+
+        /* Skills grid */
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 8px;
+        }
+
+        .skill-category {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .skill-category h4 {
+            font-weight: 700;
+            color: #0b3b4f;
+            margin-bottom: 8px;
+            font-size: 15px;
+            border-left: 3px solid #0b3b4f;
+            padding-left: 8px;
+        }
+
+        .skill-items {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #2c3e44;
+        }
+
+        /* Two-column layout for projects/experience if needed */
+        .two-col {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .col {
+            flex: 1;
+            min-width: 220px;
+        }
+
+        hr {
+            margin: 12px 0;
+            border: none;
+            height: 1px;
+            background: #e0e8ed;
+        }
+
+        /* Print styles */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .resume {
+                box-shadow: none;
+                border-radius: 0;
+            }
+            .contact-bar a {
+                text-decoration: none;
+            }
+            .header {
+                background: #0b3b4f;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .section-title {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 650px) {
+            .content {
+                padding: 20px;
+            }
+            .header {
+                padding: 20px;
+            }
+            .contact-bar {
+                gap: 12px;
+                font-size: 11px;
+            }
+            .entry-header {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume">
+        <!-- Header -->
+        <div class="header">
+            <h1>Sagor Das</h1>
+            <div class="subtitle">Biomedical Engineering Student & Researcher</div>
+            <div class="contact-bar">
+                <span>📞 +880 1759284927</span>
+                <a href="mailto:sagor6767das@gmail.com">✉️ sagor6767das@gmail.com</a>
+                <span>📍 Mirpur, Dhaka, Bangladesh</span>
+                <a href="#">🔗 linkedin.com/in/sagordas</a>
+                <a href="#">🐙 github.com/sagorghhj253</a>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <!-- Professional Summary -->
+            <div class="section">
+                <div class="section-title">Professional Summary</div>
+                <p style="font-size: 14.5px; text-align: justify;">Motivated Biomedical Engineering student at Military Institute of Science and Technology (MIST) with hands-on research experience at the National Institute of Biotechnology (NIB). Proficient in molecular biology techniques, microbial biotechnology, bioinformatics, and computational drug discovery. Experienced in microfluidics, finite element analysis (COMSOL, ANSYS), biomechanical modeling (OpenSim), and AI-driven healthcare solutions. Strong leadership background as Club Coordinator at MIST Eindhoven Club. Seeking opportunities to contribute to biomedical research and innovation.</p>
+            </div>
+
+            <!-- Education -->
+            <div class="section">
+                <div class="section-title">Education</div>
+                <div class="entry">
+                    <div class="entry-header">
+                        <span class="entry-title">B.Sc. in Biomedical Engineering</span>
+                        <span class="entry-date">Graduation: 2026</span>
+                    </div>
+                    <div class="entry-location">Military Institute of Science and Technology (MIST), Dhaka, Bangladesh</div>
+                    <div class="entry-list" style="list-style: none; padding-left: 0;">
+                        <li style="margin-bottom: 2px;"><strong>Relevant Courses:</strong> Molecular Biology, Bioinformatics, Medical Instrumentation, Biomaterials, Signal Processing, Microfluidics, Biomechanics</li>
+                    </div>
+                </div>
+                <div class="entry">
+                    <div class="entry-header">
+                        <span class="entry-title">Higher Secondary Certificate (HSC)</span>
+                        <span class="entry-date">November 2019 – November 2021</span>
+                    </div>
+                    <div class="entry-location">Bhasha Soinik Ajit Guha College, Comilla, Bangladesh</div>
+                    <div><strong>GPA: 5.00/5.00</strong> &nbsp;| Group: Science (Physics, Chemistry, Biology, Mathematics)</div>
+                </div>
+            </div>
+
+            <!-- Thesis Project -->
+            <div class="section">
+                <div class="section-title">Thesis Project</div>
+                <div class="entry">
+                    <div class="entry-title">Development of a Microfluidic Device to Detect Anti-dsDNA Autoantibodies and Therapeutics by Computational Analysis</div>
+                    <div class="entry-date" style="margin-bottom: 6px;">Ongoing</div>
+                    <ul class="entry-list">
+                        <li>Designing and simulating a microfluidic biosensor for detection of anti-dsDNA autoantibodies, a key biomarker for Systemic Lupus Erythematosus (SLE).</li>
+                        <li>Implementing computational analysis for therapeutic screening and binding affinity prediction.</li>
+                        <li>Aiming to develop a point-of-care diagnostic device for early detection of autoimmune diseases.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Research Experience -->
+            <div class="section">
+                <div class="section-title">Research Experience</div>
+                <div class="entry">
+                    <div class="entry-header">
+                        <span class="entry-title">Research Intern</span>
+                        <span class="entry-date">May 2025 – June 2025</span>
+                    </div>
+                    <div class="entry-location">National Institute of Biotechnology (NIB), Savar, Dhaka — Molecular Biology & Bioinformatics & Microbiology Divisions</div>
+                    <ul class="entry-list">
+                        <li>Performed DNA/RNA isolation, qPCR, Sanger Sequencing, and gel electrophoresis for molecular diagnostics.</li>
+                        <li>Conducted bacterial culture, identification, and antibiotic susceptibility testing on 23 Urinary Tract Infection clinical isolates.</li>
+                        <li>Executed in silico molecular docking using AutoDock Vina to screen drug candidates against target proteins.</li>
+                        <li>Assembled genomic sequences using SPAdes on Linux environment.</li>
+                        <li>Developed KNN-based classifier with PCA for breast cancer subtype prediction (85% accuracy).</li>
+                        <li>Identified potential drug targets in HTLV-1 using homology modeling and molecular docking.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Academic Projects -->
+            <div class="section">
+                <div class="section-title">Academic Projects</div>
+                
+                <div class="entry">
+                    <div class="entry-header">
+                        <span class="entry-title">AI-Powered Web-Based Rehabilitation Exercise Tracker</span>
+                        <span class="entry-date">2025–2026</span>
+                    </div>
+                    <ul class="entry-list">
+                        <li>Developed a web-based rehabilitation tracking system using AI for real-time pose, hand, and face feedback. Implemented computer vision and MediaPipe algorithms to monitor patient exercise form.</li>
+                        <li>Designed for remote physiotherapy applications to improve patient adherence and outcomes.</li>
+                    </ul>
+                </div>
+
+                <div class="entry">
+                    <div class="entry-header">
+                        <span class="entry-title">Segmentation of Brain Tumors in MRI Images Using Active Contour Techniques</span>
+                        <span class="entry-date">2023</span>
+                    </div>
+                    <ul class="entry-list">
+                        <li>Applied active contour segmentation to delineate tumor boundaries in brain MRI scans. Pre-processed images using filtering and enhancement techniques.</li>
+                        <li>Validated results against ground truth annotations, achieving reliable tumor detection.</li>
+                    </ul>
+                </div>
+
+                <div class="entry">
+                    <div class="entry-header">
+                        <span class="entry-title">Design and Development of a Digital Heart Murmur Detection System</span>
+                        <span class="entry-date">2024</span>
+                    </div>
+                    <ul class="entry-list">
+                        <li>Designed a digital stethoscope-based system for automated heart murmur detection using signal processing (time-frequency analysis) and classification algorithms.</li>
+                    </ul>
+                </div>
+
+                <div class="entry">
+                    <div class="entry-header">
+                        <span class="entry-title">Design and Development of EMG-Controlled Prosthetic Hand</span>
+                        <span class="entry-date">2024</span>
+                    </div>
+                    <ul class="entry-list">
+                        <li>Designed a microprocessor-controlled prosthetic hand using surface EMG signals for intuitive user control. Affordable, lightweight myoelectric prosthesis for upper-limb amputees.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Leadership -->
+            <div class="section">
+                <div class="section-title">Leadership & Extracurricular</div>
+                <div class="entry">
+                    <div class="entry-header">
+                        <span class="entry-title">Club Coordinator</span>
+                        <span class="entry-date">2025–2026</span>
+                    </div>
+                    <div class="entry-location">MIST Eindhoven Club, Military Institute of Science and Technology</div>
+                    <ul class="entry-list">
+                        <li>Led and coordinated club activities, workshops, and events for biomedical engineering students.</li>
+                        <li>Organized technical sessions and fostered collaboration between students and faculty.</li>
+                        <li>Managed club operations and represented student interests to the department.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Technical Skills -->
+            <div class="section">
+                <div class="section-title">Technical Skills</div>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>Laboratory Techniques</h4>
+                        <div class="skill-items">DNA/RNA Isolation & Purification, PCR & qPCR, Gel Electrophoresis, Sanger Sequencing, Bacterial Culture, Antibiotic Sensitivity Testing</div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Simulation & Design</h4>
+                        <div class="skill-items">SolidWorks, ANSYS (FEA & CFD), COMSOL Multiphysics, OpenSim, Kimera</div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Programming & Computational</h4>
+                        <div class="skill-items">C, Python (Basic), Linux, MATLAB (Signal/Image Processing)</div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Bioinformatics & AI</h4>
+                        <div class="skill-items">AutoDock Vina, BLAST, UniProt, PDB, Machine Learning (KNN, PCA), Computer Vision Pose Detection</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Publications & Certifications in two columns -->
+            <div class="two-col">
+                <div class="col">
+                    <div class="section" style="margin-bottom: 0;">
+                        <div class="section-title">Research Publications (in prep.)</div>
+                        <ul class="entry-list" style="margin-top: 0;">
+                            <li>Breast Cancer Subtype Prediction using KNN with PCA Feature Selection (2025)</li>
+                            <li>Identification of Potential Drug Targets in HTLV-1 via Integrated In Silico Approaches (2025)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="section" style="margin-bottom: 0;">
+                        <div class="section-title">Certifications & Trainings</div>
+                        <ul class="entry-list" style="margin-top: 0;">
+                            <li>Hands-on Training in Next-Generation Sequencing (NGS) – NIB (2025)</li>
+                            <li>Bioinformatics & Computational Drug Discovery Workshop – NIB (2025)</li>
+                            <li>MIST Einthoven Club Presidential Panel Certification CELESTRA'26 (2026)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Languages -->
+            <div class="section" style="margin-bottom: 5px;">
+                <div class="section-title">Languages</div>
+                <div class="skills-grid" style="gap: 15px;">
+                    <div><strong>Bengali:</strong> Native</div>
+                    <div><strong>English:</strong> Professional working proficiency</div>
+                </div>
+            </div>
+            <hr style="margin-top: 12px;">
+            <div style="font-size: 11px; text-align: center; color: #5f7f8c; margin-top: 12px;">Updated 2025 — Sagor Das</div>
+        </div>
+    </div>
+</body>
+</html>
